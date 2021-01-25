@@ -12,7 +12,7 @@
 * side bar to add workflow components to workspace
 # 5. Workflow for story progression 
 * Three different buckets (not yet prioritized, current, completed)
-# 6 stories have different statuses 
+# 6 Stories have different statuses 
 * Started submitted approved   
 # 7. Drag and Drop stories for prioritization 
 * Stories can be dragged from different buckets for progression
