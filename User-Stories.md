@@ -69,3 +69,22 @@ As an unauthorized user, I want to be able to login to the website via a form, s
 * What routes should we use for sign up?
   * User will sign up via /signup route 
   * If sign up is successful, user will be redirected to /homepage
+
+# Log Out
+***
+As a user, I want to be able to log out of my account at my leisure. When I click the "Logout" button/link in the user dropdown menu, I want to be able to hide my account information from the rest of the users on this device.
+
+# Questions
+* Will the user have access to the logout button on each page or just on their profile or homepage?
+* * this is available on each page in the global navbar 
+* What routes should we use for logout?
+* * /logout
+* Where should the user be redirected after logging out?
+* * User should be redirected to the /homepage
+
+# Acceptance Criteria
+* Given that I'm a user who is currently logged in
+  * When I'm on the / homepage route
+  * Then there will be a Logout button/link in the user drop down on the global navbarthat I can click at my leisure, so I will be able to hide my account  information
+* Given that I am a user that is logged in, when I click the Logout button/link
+  * Then, I will be redirected to the /homepage and my account information will be hidden
