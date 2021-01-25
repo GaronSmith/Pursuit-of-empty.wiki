@@ -88,3 +88,13 @@ As a user, I want to be able to log out of my account at my leisure. When I clic
   * Then there will be a Logout button/link in the user drop down on the global navbarthat I can click at my leisure, so I will be able to hide my account  information
 * Given that I am a user that is logged in, when I click the Logout button/link
   * Then, I will be redirected to the /homepage and my account information will be hidden
+
+# Individual Project Page 
+
+# Story Progression workflow 
+
+# Story Statuses 
+
+# Drag and drop prioritization and workflow 
+
+# Project owner approval
