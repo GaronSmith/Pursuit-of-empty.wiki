@@ -17,5 +17,4 @@
 # 7. Drag and Drop stories for prioritization 
 * Stories can be dragged from different buckets for progression
 * stories can be vertically prioritized
-# 8. Submission approval by project owner. 
-* project owner can approve submissions and add them to completed workflow status 
+
